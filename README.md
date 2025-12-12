@@ -1,6 +1,6 @@
-# Keenetic Route Generator - Chrome Extension
+# Auto-bat-4VPN - Chrome Extension
 
-Расширение для Google Chrome, которое автоматически формирует BAT файлы для маршрутизации в роутере Keenetic.
+Расширение для Chrome, которое автоматически формирует BAT файлы для настройки статических амршрутов в роутере Keenetic.
 
 ## Функциональность
 
