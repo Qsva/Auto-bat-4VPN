@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keenetic Route Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Keenetic Route Generator</h1>
+    </div>
+    
+    <div class="settings-section">
+      <label for="router-domain">Домен роутера Keenetic:</label>
+      <div class="input-group">
+        <input type="text" id="router-domain" placeholder="домен вашего роутера Keenetic" />
+        <button id="save-domain-btn" class="btn btn-secondary">Сохранить</button>
+      </div>
+      <div id="domain-status" class="status-message"></div>
+    </div>
+
+    <div class="action-section">
+      <div class="current-domain">
+        <span id="current-domain-label">Текущий домен: </span>
+        <span id="current-domain-value">Не определен</span>
+      </div>
+      
+      <button id="fetch-ips-btn" class="btn btn-primary" disabled>Бачнуть</button>
+      
+      <div id="progress" class="progress hidden">
+        <div class="spinner"></div>
+        <span id="progress-text">Получение IP адресов...</span>
+      </div>
+
+      <div id="result-info" class="result-info hidden">
+        <span id="ip-count">0</span> IP адресов найдено
+      </div>
+
+      <button id="save-bat-btn" class="btn btn-success hidden" disabled>Сохранить BAT</button>
+    </div>
+
+    <div id="error-message" class="error-message hidden"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
